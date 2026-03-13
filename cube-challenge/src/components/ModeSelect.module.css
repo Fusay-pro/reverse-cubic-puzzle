@@ -1,0 +1,75 @@
+.wrapper {}
+
+.label {
+  font-family: 'Fredoka One', cursive;
+  font-size: 20px;
+  color: var(--yellow);
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.card {
+  background: var(--surface);
+  border: 3px solid transparent;
+  border-radius: 18px;
+  padding: 20px 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  user-select: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card.selected {
+  border-color: var(--accent);
+  background: var(--surface2);
+}
+
+.icon {
+  font-size: 36px;
+}
+
+.name {
+  font-family: 'Fredoka One', cursive;
+  font-size: 18px;
+}
+
+.desc {
+  font-size: 11px;
+  color: var(--muted);
+  font-weight: 700;
+  line-height: 1.5;
+  white-space: pre-line;
+}
+
+.startBtn {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--orange), var(--purple));
+  color: white;
+  font-family: 'Fredoka One', cursive;
+  font-size: 22px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.startBtn:hover {
+  transform: scale(1.02);
+  filter: brightness(1.1);
+}

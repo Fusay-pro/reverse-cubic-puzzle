@@ -1,0 +1,31 @@
+:root {
+  --bg: #0D0D1A;
+  --surface: #16162A;
+  --surface2: #1E1E38;
+  --text: #F0F0FF;
+  --muted: #8888AA;
+  --yellow: #FFD93D;
+  --orange: #FF6B35;
+  --blue: #4ECDC4;
+  --purple: #C77DFF;
+  --green: #6BCB77;
+  --red: #FF6B6B;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Nunito', sans-serif;
+  min-height: 100vh;
+}
+
+button {
+  font-family: 'Nunito', sans-serif;
+  cursor: pointer;
+}

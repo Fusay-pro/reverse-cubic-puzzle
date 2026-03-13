@@ -1,0 +1,22 @@
+.wrapper {
+  text-align: center;
+  overflow-x: auto;
+}
+
+.net {
+  display: inline-grid;
+  grid-template-columns: repeat(12, 28px);
+  grid-template-rows: repeat(9, 28px);
+  gap: 2px;
+}
+
+.cell {
+  border-radius: 4px;
+  border: 1.5px solid rgba(0, 0, 0, 0.25);
+  transition: background 0.3s;
+}
+
+.empty {
+  background: transparent;
+  border: none;
+}
